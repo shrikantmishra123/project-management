@@ -1,0 +1,92 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Website Redesign",
+      "description": "This is the first project.",
+      "startDate": "2024-01-01",
+      "endDate": "2024-06-30",
+      "status": "In Progress"
+    },
+    {
+      "id": "2",
+      "name": "Mobile App Development",
+      "description": "This is the second project.",
+      "startDate": "2024-02-15",
+      "endDate": "2024-12-31",
+      "status": "Not Started"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "projectId": 1,
+      "title": "Design UI",
+      "description": "Create wireframes and mockups for the application.",
+      "assignedTo": "Alice",
+      "dueDate": "2024-02-15",
+      "status": "Completed"
+    },
+    {
+      "id": "2",
+      "projectId": 1,
+      "title": "Develop Backend",
+      "description": "Set up the server and database.",
+      "assignedTo": "Bob",
+      "dueDate": "2024-03-30",
+      "status": "In Progress"
+    }
+  ],
+  "teams": [
+    {
+      "id": "1",
+      "name": "Development Team",
+      "members": [
+        "Alice",
+        "Bob",
+        "Charlie",
+        "boby"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Design Team",
+      "members": [
+        "David",
+        "Eve"
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Development Team",
+      "members": [
+        "Alice",
+        "Bob",
+        "Charlie"
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Development Team",
+      "members": [
+        "Alice",
+        "Bob",
+        "Charlie"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "alice",
+      "password": "12345",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "bob",
+      "password": "12345",
+      "role": "user"
+    }
+  ]
+}
